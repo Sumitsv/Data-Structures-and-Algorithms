@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Sumitsv/mydsarepo24/tree/master/0033-search-in-rotated-sorted-array) |
 | [0704-binary-search](https://github.com/Sumitsv/mydsarepo24/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Sumitsv/mydsarepo24/tree/master/0713-subarray-product-less-than-k) |
+| [1201-ugly-number-iii](https://github.com/Sumitsv/mydsarepo24/tree/master/1201-ugly-number-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Sumitsv/mydsarepo24/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Sumitsv/mydsarepo24/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Sumitsv/mydsarepo24/tree/master/0070-climbing-stairs) |
+| [1201-ugly-number-iii](https://github.com/Sumitsv/mydsarepo24/tree/master/1201-ugly-number-iii) |
 ## Recursion
 |  |
 | ------- |
@@ -143,4 +145,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Sumitsv/mydsarepo24/tree/master/0054-spiral-matrix) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sumitsv/mydsarepo24/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sumitsv/mydsarepo24/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sumitsv/mydsarepo24/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sumitsv/mydsarepo24/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sumitsv/mydsarepo24/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sumitsv/mydsarepo24/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
