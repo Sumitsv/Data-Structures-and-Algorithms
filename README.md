@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Sumitsv/mydsarepo24/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Sumitsv/mydsarepo24/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Sumitsv/mydsarepo24/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/Sumitsv/mydsarepo24/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/Sumitsv/mydsarepo24/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Sumitsv/mydsarepo24/tree/master/0070-climbing-stairs) |
 | [1201-ugly-number-iii](https://github.com/Sumitsv/mydsarepo24/tree/master/1201-ugly-number-iii) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0006-zigzag-conversion](https://github.com/Sumitsv/mydsarepo24/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/Sumitsv/mydsarepo24/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/Sumitsv/mydsarepo24/tree/master/0043-multiply-strings) |
 ## Memoization
 |  |
 | ------- |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Sumitsv/mydsarepo24/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/Sumitsv/mydsarepo24/tree/master/0054-spiral-matrix) |
 ## Combinatorics
 |  |
