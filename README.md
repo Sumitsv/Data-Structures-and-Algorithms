@@ -66,12 +66,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Sumitsv/mydsarepo24/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/Sumitsv/mydsarepo24/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sumitsv/mydsarepo24/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Sumitsv/mydsarepo24/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sumitsv/mydsarepo24/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Sumitsv/mydsarepo24/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sumitsv/mydsarepo24/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Sumitsv/mydsarepo24/tree/master/0242-valid-anagram) |
 ## Counting
 |  |
 | ------- |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/Sumitsv/mydsarepo24/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/Sumitsv/mydsarepo24/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Sumitsv/mydsarepo24/tree/master/0043-multiply-strings) |
+| [0242-valid-anagram](https://github.com/Sumitsv/mydsarepo24/tree/master/0242-valid-anagram) |
 ## Memoization
 |  |
 | ------- |
